@@ -1,4 +1,4 @@
-# Lab Exam: Practice of Blockchain Technology for Digital Business
+# Lab Test: Practice of Blockchain Technology for Digital Business
 
 Welcome to the practical lab for our blockchain course. In this 1-hour test, you will apply the concepts of decentralized data systems by building the core logic of an immutable ledger. 
 
